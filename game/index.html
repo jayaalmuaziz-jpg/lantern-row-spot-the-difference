@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Row — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div id="brand">
+      <h1>Lantern Row</h1>
+      <p id="level-name">Level 1 · Night Market</p>
+    </div>
+    <div id="counter" aria-live="polite">
+      <span id="remaining-number">10</span>
+      <span id="remaining-label">differences<br>remaining</span>
+    </div>
+    <div id="stats">
+      <div class="stat"><span class="stat-label">Found</span><strong id="found-count">0 / 10</strong></div>
+      <div class="stat"><span class="stat-label">Score</span><strong id="score">0</strong></div>
+      <div class="stat"><span class="stat-label">Time</span><strong id="clock">3:00</strong></div>
+    </div>
+    <div id="actions">
+      <button id="hint-button" type="button">Hint (H) · <span id="hints-left">3</span></button>
+      <button id="pause-button" type="button">Pause (P)</button>
+      <button id="restart-button" type="button">Restart</button>
+    </div>
+  </header>
+  <div id="timer-track"><div id="timer-bar"></div></div>
+  <section id="board-wrap">
+    <canvas id="board" width="1160" height="500" tabindex="0"
+      aria-label="Two near-identical pictures side by side. Click a difference, or move the crosshair with arrow keys and press Enter."></canvas>
+    <div id="overlay" hidden>
+      <h2 id="overlay-title">Level complete</h2>
+      <p id="overlay-text"></p>
+      <button id="overlay-button" type="button">Next level</button>
+    </div>
+  </section>
+  <footer id="foot">
+    <div id="dots" aria-label="Progress"></div>
+    <p id="message">Click either picture where they differ. Wrong clicks cost 5 seconds.</p>
+    <p id="keys">Mouse click · Arrow keys + Enter · H hint · P pause</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
