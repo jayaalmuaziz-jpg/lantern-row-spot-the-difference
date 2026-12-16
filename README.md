@@ -1,5 +1,12 @@
 # Lantern Row — Spot the Difference
 
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jayaalmuaziz-jpg/lantern-row-spot-the-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/jayaalmuaziz-jpg/lantern-row-spot-the-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+
+Entered in the make.fun bounty
+[Make the best spot the difference game](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400).
+
 A complete, original spot-the-difference game that runs offline in a desktop
 browser from its own static files. Three hand-drawn scenes — a night market,
 an orchard morning and a harbor at dusk — each hide 10 differences between
